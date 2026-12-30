@@ -4,7 +4,7 @@ title: MD Student
 group: grad
 position: MD student
 order: 9
-photo: /uploads/curly-haired-scientist-with-folded-arms.png
+photo: /uploads/ralph-s-folded-arms-lab-portrait.png
 summary: "- MD Candidate, American University of Beirut (AUB), Class of 2029."
 description: >-
   Ralph’s research interests span molecular biology, genetics, and clinical
@@ -15,6 +15,7 @@ description: >-
 
 
   At NO.KIT.LAB, Ralph is undertaking research training in genomics and developing his understanding of experimental approaches to human disease. With a particular interest in hematology and oncology, he aspires to combine clinical practice with translational research
+hobbies: Running, strength training, and volunteering in my community.
 start_year: "2026"
 visible: true
 ---
