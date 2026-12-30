@@ -1,14 +1,17 @@
 ---
 name: Athar Khalil
-title: Prof.
+title: Dr.
 group: pi
 position: Principal Investigator · Assistant Professor
 order: 1
 photo: /uploads/people/athar-khalil.jpg
-summary: Assistant Professor of Biochemistry and Molecular Genetics at AUB, working on CRISPR-based functional genomics and translational cancer models.
+summary: Assistant Professor of Biochemistry and Molecular Genetics at AUB,
+  working on CRISPR-based functional genomics and translational cancer models.
 description: ""
-fun_fact: Athar splits her academic life between Beirut and Cleveland, which means science happens across two continents, several time zones, and usually with coffee nearby. ☕
 hobbies: ""
+fun_fact: Athar splits her academic life between Beirut and Cleveland, which
+  means science happens across two continents, several time zones, and usually
+  with coffee nearby. ☕
 emails:
   - axk1472@case.edu
   - ak195@aub.edu.lb
