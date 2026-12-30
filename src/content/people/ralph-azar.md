@@ -4,6 +4,7 @@ title: MD Student
 group: grad
 position: MD student
 order: 9
+photo: /uploads/curly-haired-scientist-with-folded-arms.png
 summary: "- MD Candidate, American University of Beirut (AUB), Class of 2029."
 description: >-
   Ralph’s research interests span molecular biology, genetics, and clinical
